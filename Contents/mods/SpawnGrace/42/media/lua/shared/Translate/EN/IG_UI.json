@@ -1,0 +1,5 @@
+{
+    "IGUI_SpawnGrace_Waiting": "Protected: invisible until you move",
+    "IGUI_SpawnGrace_Countdown": "Invisible for %1 more s",
+    "IGUI_SpawnGrace_Over": "Protection over: zombies can see you"
+}

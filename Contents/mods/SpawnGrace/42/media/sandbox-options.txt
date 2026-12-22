@@ -1,0 +1,16 @@
+VERSION = 1,
+
+option SpawnGrace.Enabled = {
+	type = boolean, default = true,
+	page = SpawnGrace, translation = SpawnGrace_Enabled,
+}
+
+option SpawnGrace.Seconds = {
+	type = integer, min = 1, max = 600, default = 8,
+	page = SpawnGrace, translation = SpawnGrace_Seconds,
+}
+
+option SpawnGrace.MaxWaitMinutes = {
+	type = integer, min = 1, max = 60, default = 5,
+	page = SpawnGrace, translation = SpawnGrace_MaxWaitMinutes,
+}

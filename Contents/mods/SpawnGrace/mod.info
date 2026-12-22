@@ -1,0 +1,8 @@
+name=Spawn Grace
+id=SpawnGrace
+description=Spawn protection that waits for you: you stay invisible to zombies after joining or respawning, and the countdown only starts when you move. / Protecao ao nascer: invisivel para os zumbis ao entrar ou renascer, e a contagem so comeca quando voce se mexe.
+author=Swamp Loco
+poster=poster.png
+version=1.0.0
+modversion=1.0.0
+versionMin=42.0
