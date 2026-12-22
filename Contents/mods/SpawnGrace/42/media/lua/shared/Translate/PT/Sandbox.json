@@ -1,0 +1,9 @@
+{
+    "Sandbox_SpawnGrace": "Proteção ao Nascer",
+    "Sandbox_SpawnGrace_Enabled": "Proteção ao nascer ativada",
+    "Sandbox_SpawnGrace_Enabled_tooltip": "Ao entrar no servidor ou renascer, o jogador fica invisível para os zombies até se mexer.",
+    "Sandbox_SpawnGrace_Seconds": "Segundos de proteção depois de se mexer",
+    "Sandbox_SpawnGrace_Seconds_tooltip": "A contagem começa no primeiro movimento, ação ou ataque. Tempo real, de 1 a 8 segundos.",
+    "Sandbox_SpawnGrace_MaxWaitMinutes": "Espera máxima parado (minutos)",
+    "Sandbox_SpawnGrace_MaxWaitMinutes_tooltip": "Se o jogador ficar parado durante este tempo, a contagem começa na mesma."
+}
