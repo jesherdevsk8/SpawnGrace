@@ -29,7 +29,7 @@ Nao use junto com o Safe Spawn: os dois mexem na mesma flag.
 | Opcao | Padrao | O que e |
 |---|---|---|
 | `SpawnGrace.Enabled` | true | liga a protecao |
-| `SpawnGrace.Seconds` | 8 | segundos de protecao depois do primeiro movimento |
+| `SpawnGrace.Seconds` | 5 | segundos de protecao depois do primeiro movimento (1 a 8) |
 | `SpawnGrace.MaxWaitMinutes` | 5 | tempo maximo parado antes de a contagem comecar |
 
 ## Servidor

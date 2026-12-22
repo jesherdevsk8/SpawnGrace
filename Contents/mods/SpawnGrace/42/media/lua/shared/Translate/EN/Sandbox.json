@@ -3,7 +3,7 @@
     "Sandbox_SpawnGrace_Enabled": "Spawn protection on",
     "Sandbox_SpawnGrace_Enabled_tooltip": "After joining or respawning, the player is invisible to zombies until they move.",
     "Sandbox_SpawnGrace_Seconds": "Protection seconds after moving",
-    "Sandbox_SpawnGrace_Seconds_tooltip": "The countdown starts on the first move, action or attack. Real time.",
+    "Sandbox_SpawnGrace_Seconds_tooltip": "The countdown starts on the first move, action or attack. Real time, 1 to 8 seconds.",
     "Sandbox_SpawnGrace_MaxWaitMinutes": "Max wait standing still (minutes)",
     "Sandbox_SpawnGrace_MaxWaitMinutes_tooltip": "If the player stands still this long, the countdown starts anyway."
 }

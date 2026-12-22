@@ -97,7 +97,7 @@ local function onTick()
         local maxWait = opt("MaxWaitMinutes", 5) * 60000
         if acted(s, player) or now - s.since >= maxWait then
             s.phase = "countdown"
-            s.endMs = now + opt("Seconds", 8) * 1000
+            s.endMs = now + math.min(opt("Seconds", 5), 8) * 1000
             s.shown = nil
         elseif now - s.lastHalo >= HALO_WAIT_EVERY_MS then
             s.lastHalo = now

@@ -6,7 +6,7 @@ option SpawnGrace.Enabled = {
 }
 
 option SpawnGrace.Seconds = {
-	type = integer, min = 1, max = 600, default = 8,
+	type = integer, min = 1, max = 8, default = 5,
 	page = SpawnGrace, translation = SpawnGrace_Seconds,
 }
 
