@@ -7,7 +7,7 @@ Guide for AI coding agents working on this repository, whatever the tool or mode
 **Spawn Grace** is a Project Zomboid **Build 42** mod in Lua. After joining or respawning the player is invisible to zombies, and the countdown only starts on the first move, action, vehicle or attack. It works in singleplayer and multiplayer, and it is client-only.
 
 - Mod ID: `SpawnGrace`
-- Steam Workshop ID: not published yet
+- Steam Workshop ID: `3861381465`
 - This repository **is** the Workshop upload folder. The in-game uploader sends only `Contents/`, `preview.png` and `workshop.txt`.
 - It replaces the Workshop mod [B42] Safe Spawn (`MinidoracatSafeSpawn`, 3653490664) on the maintainer's server. Never run both.
 

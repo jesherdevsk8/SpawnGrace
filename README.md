@@ -36,7 +36,7 @@ Do not use it together with another spawn protection mod (such as Safe Spawn): b
 ## Server setup
 
     Mods=...;SpawnGrace
-    WorkshopItems=...;<this mod's Workshop ID>
+    WorkshopItems=...;3861381465
 
 ## License
 

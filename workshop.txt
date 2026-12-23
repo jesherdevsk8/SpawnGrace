@@ -1,4 +1,5 @@
 version=1
+id=3861381465
 title=Spawn Grace
 description=[h1]Spawn Grace[/h1]
 description=Spawn protection that waits for you. After joining or respawning you are invisible to zombies, and the countdown only starts when you move.
@@ -18,5 +19,5 @@ description=Ao entrar ou renascer voce fica invisivel para os zumbis, e a contag
 description=
 description=Mod ID: SpawnGrace
 description=License: MIT
-tags=Build 42;Multiplayer;Misc
+tags=Build 42;Misc;Multiplayer
 visibility=unlisted
